@@ -2,7 +2,7 @@
 
 📚 Beginner developer learning Python and software development.
 
-🛠️ Python, Flask, SQL, HTML5, CSS
+🛠️ Python, SQL, HTML5, CSS
 
 💻 Interested in backend and simple applications.
 
