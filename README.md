@@ -8,4 +8,4 @@
 
 🚀 Learning through practice.
 
-🌐 Website: https://yevheniiabukh.netlify.app/
+🌐 Website: https://yevheniiabukh.github.io/Porfolio/
